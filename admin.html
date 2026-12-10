@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="css/fonts.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="vendor/leaflet/leaflet.css"><title data-i18n="admin_title">MASARI – مساري</title></head>
+<body>
+<header class="top">
+  <a class="brand" href="admin.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F6BF0"/><path d="M10 29c0-7 7-4 10-9s0-8 10-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="10" cy="29" r="3.6" fill="#fff"/><circle cx="30" cy="12" r="3.6" fill="#0A2A66" stroke="#fff" stroke-width="2"/></svg><span><b data-i18n="admin_brand">MASARI</b><small data-i18n="app_sub">مساري</small></span></a>
+  <span class="sp"></span>
+  <a class="pill hide-s" href="index.html" data-i18n="nav_voyageur"></a>
+  <div class="userchip"><span class="av" id="av"></span><span class="nm" id="uname"></span></div>
+  <div class="lang"><button class="lang-btn" data-lang="ar">عربية</button><button class="lang-btn" data-lang="fr">FR</button></div>
+  <button class="pill" id="logout" data-i18n="logout"></button>
+</header>
+<div class="admin">
+  <nav class="side" id="side">
+    <button data-v="dashboard" data-i18n="m_dashboard"></button>
+    <button data-v="buses" data-i18n="m_buses"></button>
+    <button data-v="drivers" data-i18n="drivers_accounts"></button>
+    <button data-v="lines" data-i18n="m_lines"></button>
+    <button data-v="stations" data-i18n="m_stations"></button>
+    <button data-v="trips" data-i18n="m_trips"></button>
+    <button data-v="tickets" data-i18n="tickets_payments"></button>
+    <button data-v="subscriptions" data-i18n="sub_admin_nav"></button>
+    <button data-v="subscribers" data-i18n="sub_driver_nav" hidden></button>
+    <button data-v="reports" data-i18n="m_reports"></button>
+    <button data-v="users" data-i18n="m_users"></button>
+    <span class="sp"></span>
+    <button id="resetBtn" data-i18n="reset_data"></button>
+  </nav>
+  <main class="main" id="view"></main>
+</div>
+<dialog id="dlg"></dialog>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/i18n.js"></script><script src="js/store.js"></script><script src="js/subscriptions.js"></script><script src="js/auth.js"></script><script src="js/map.js"></script><script src="js/admin.js"></script>
+</body>
+</html>

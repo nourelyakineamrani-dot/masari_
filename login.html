@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="css/fonts.css"><link rel="stylesheet" href="css/style.css"><title data-i18n="login_page_title">MASARI</title></head>
+<body>
+<div class="auth">
+  <section class="hero">
+    <svg class="art" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M-20 700 C 150 620 120 480 260 430 S 420 300 380 190 S 520 60 640 40" fill="none" stroke="#1F6BF0" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round" opacity=".9"/>
+      <path d="M-20 520 C 90 500 150 560 240 520 S 330 380 470 400 S 560 520 640 480" fill="none" stroke="#8DB4FA" stroke-width="2.5" opacity=".35"/>
+      <g fill="#061A45" stroke="#fff" stroke-width="3.5"><circle cx="260" cy="430" r="11"/><circle cx="380" cy="190" r="11"/><circle cx="150" cy="590" r="11"/></g>
+      <g fill="#1F6BF0" opacity=".16"><circle cx="500" cy="640" r="150"/><circle cx="80" cy="140" r="110"/></g>
+    </svg>
+    <a class="brand" href="login.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F6BF0"/><path d="M10 29c0-7 7-4 10-9s0-8 10-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 0"/><circle cx="10" cy="29" r="3.6" fill="#fff"/><circle cx="30" cy="12" r="3.6" fill="#0A2A66" stroke="#fff" stroke-width="2"/></svg><span><b>MASARI – مساري</b><small data-i18n="app_sub"></small></span></a>
+    <div class="copy">
+      <h1 data-i18n="login_title"></h1>
+      <p data-i18n="login_sub"></p>
+      <ul><li><i></i><span data-i18n="hero_1"></span></li><li><i></i><span data-i18n="hero_2"></span></li><li><i></i><span data-i18n="hero_3"></span></li></ul>
+    </div>
+  </section>
+
+  <section class="formside">
+    <div class="bar"><div class="lang"><button class="lang-btn" data-lang="ar">عربية</button><button class="lang-btn" data-lang="fr">FR</button></div></div>
+    <div class="formwrap">
+      <div id="already" class="already" hidden></div>
+      <h2 id="ftitle"></h2>
+      <div class="roles" role="tablist">
+        <button type="button" id="roleV" class="on" data-i18n="role_voyageur"></button>
+        <button type="button" id="roleA" data-i18n="role_admin"></button>
+      </div>
+      <form id="form" novalidate>
+        <div id="nameBox"><label for="name" data-i18n="name"></label><input type="text" id="name" autocomplete="name"></div>
+        <label for="email" data-i18n="email"></label><input type="email" id="email" autocomplete="email" dir="ltr">
+        <label for="pw" data-i18n="password"></label>
+        <div class="pwbox"><input type="password" id="pw" autocomplete="current-password" dir="ltr"><button type="button" id="showpw" data-i18n="show_pw"></button></div>
+        <div id="err" class="msg err" hidden></div>
+        <button class="btn block" id="submit" type="submit"></button>
+      </form>
+      <button class="linkbtn" id="toggle" type="button"></button>
+      <div class="demo" id="demo" hidden><span data-i18n="admin_note"></span> <code>admin@masari.dz</code> / <code>Masari@2026</code></div>
+    </div>
+  </section>
+</div>
+<script src="js/i18n.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
